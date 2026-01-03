@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DS Mailer Download</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+            color: #333;
+            line-height: 1.5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #4a6ee0;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .download-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .version-box {
+            background: white;
+            border-radius: 8px;
+            padding: 25px;
+            width: 100%;
+            max-width: 350px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-top: 4px solid;
+        }
+
+        .latest {
+            border-top-color: #28a745;
+        }
+
+        .old {
+            border-top-color: #ffc107;
+        }
+
+        .version-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.4rem;
+        }
+
+        .version-tag {
+            background: #e9ecef;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .latest .version-tag {
+            background: #28a745;
+            color: white;
+        }
+
+        .version-info {
+            margin: 15px 0;
+            color: #666;
+        }
+
+        .download-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: #4a6ee0;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 15px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .download-btn:hover {
+            background: #3a5ed0;
+        }
+
+        .latest .download-btn {
+            background: #28a745;
+        }
+
+        .latest .download-btn:hover {
+            background: #218838;
+        }
+
+        .old .download-btn {
+            background: #ffc107;
+            color: #212529;
+        }
+
+        .old .download-btn:hover {
+            background: #e0a800;
+        }
+
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+
+            .version-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1><strong><span style="font-size: 30px;">DS Mailer Software</span></strong></h1>
+            <p><strong><span style="font-size: 30px;">Contact Pitter Parkar: +1 (909) 505-9179</span></strong></p>
+        </header>
+        <div class="download-container">
+            <!-- Latest Version -->
+            <div class="version-box latest">
+                <div class="version-header">
+                    <h2>Latest Version</h2><span class="version-tag">Recommended</span>
+                </div>
+                <p><strong>Version 2.1.0</strong></p>
+                <div class="version-info">
+                    <p>&bull; Enhanced features &amp; security</p>
+                    <p>&bull; Improved performance</p>
+                    <p>&bull; Latest bug fixes</p>
+                </div>
+                <a href="https://drive.google.com/uc?export=download&id=12JuCsizF3BqOu5a8s1JIzeLxvlhb_cQP"
+                    class="download-btn">Download DS Mailer 2.1.0</a>
+            </div>
+
+            <!-- Old Version -->
+            <div class="version-box old">
+                <div class="version-header">
+                    <h2>Old Version</h2><span class="version-tag">Legacy</span>
+                </div>
+                <p><strong>Version 1.8.5</strong></p>
+                <div class="version-info">
+                    <p>&bull; For compatibility needs</p>
+                    <p>&bull; Stable legacy version</p>
+                    <p>&bull; Lightweight</p>
+                </div>
+                <a href="https://drive.google.com/uc?export=download&id=1vs3amm4CHzVMQkKC9hWgHR58-V8ue-if"
+                    class="download-btn">Download DS Mailer 1.8.5</a>
+            </div>
+        </div>
+        <div class="note">
+            <p><strong>Note:</strong> We recommend downloading the latest version for the best experience. Use the old
+                version only if you have specific compatibility requirements.</p>
+        </div>
+    </div>
+</body>
+
+</html>
